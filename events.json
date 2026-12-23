@@ -1,0 +1,26 @@
+[
+  {
+    "name": "freeCodeCamp",
+    "full_name": "freeCodeCamp/freeCodeCamp",
+    "description": "Learn to code for free with projects, courses, and certifications.",
+    "html_url": "https://github.com/freeCodeCamp/freeCodeCamp",
+    "stargazers_count": 412000,
+    "language": "TypeScript"
+  },
+  {
+    "name": "transformers",
+    "full_name": "huggingface/transformers",
+    "description": "State-of-the-art machine learning for PyTorch, TensorFlow, and JAX.",
+    "html_url": "https://github.com/huggingface/transformers",
+    "stargazers_count": 145000,
+    "language": "Python"
+  },
+  {
+    "name": "elegant-spinner",
+    "full_name": "sindresorhus/elegant-spinner",
+    "description": "A dependency-free spinner for terminal applications.",
+    "html_url": "https://github.com/sindresorhus/elegant-spinner",
+    "stargazers_count": 500,
+    "language": "JavaScript"
+  }
+]
