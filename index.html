@@ -1,11 +1,22 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
   <head>
     <meta charset="utf-8">
-    <title>Stargazers log</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Starred repositories</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
   </head>
   <body>
-    <h1>Stargazers log</h1>
-    <p>A log of the repositories I've starred.</p>
+    <main class="page">
+      <header class="page-header">
+        <p class="eyebrow">Your collection</p>
+        <h1>Starred repositories</h1>
+        <p class="intro">A few useful projects saved for later.</p>
+      </header>
+
+      <p id="status" class="status" role="status">Loading repositories...</p>
+      <ul id="repository-list" class="repository-list" aria-label="Starred repositories"></ul>
+    </main>
   </body>
 </html>
